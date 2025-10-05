@@ -1,0 +1,20 @@
+<html>
+    <head>
+        <title>Async and Await</title>
+    </head>
+    <body>
+        <h2> Using Async and await function</h2>
+        <p id = "demo"></p>
+
+        <script>
+            async function add (a,b) {
+                let Response = await a + b ;
+                display(Response);
+            }
+            function display(value) {
+                document.getElementById("demo").innerHTML = value;
+            }
+            add(5 , 20);
+        </script>
+    </body>
+</html>
